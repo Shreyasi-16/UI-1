@@ -1,4 +1,4 @@
-# SmartBank UI
+# UI
 
 A digital banking user interface built with **React** and **Tailwind CSS**.  
 The project focuses on clean design, analytics-style cards, and scalable component architecture.
